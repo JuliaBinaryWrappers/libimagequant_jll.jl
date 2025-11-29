@@ -1,0 +1,135 @@
+[[libimagequant]]
+arch = "aarch64"
+git-tree-sha1 = "8d2d660061e98a4c335a8685560c26ca3bacb8d1"
+os = "macos"
+
+    [[libimagequant.download]]
+    sha256 = "b43d76cbcd6ccf0203ac8eeb86cbf7fd56d102896a7066b53f38459a8d90c715"
+    url = "https://github.com/JuliaBinaryWrappers/libimagequant_jll.jl/releases/download/libimagequant-v4.4.1+0/libimagequant.v4.4.1.aarch64-apple-darwin.tar.gz"
+[[libimagequant]]
+arch = "aarch64"
+git-tree-sha1 = "6a324295a0c52ed70da226c9c2653290dc36212e"
+libc = "glibc"
+os = "linux"
+
+    [[libimagequant.download]]
+    sha256 = "17e7503e16c3c3f97047d36dbc2fd22a4be38901d5556acbfd7deff093072aa4"
+    url = "https://github.com/JuliaBinaryWrappers/libimagequant_jll.jl/releases/download/libimagequant-v4.4.1+0/libimagequant.v4.4.1.aarch64-linux-gnu.tar.gz"
+[[libimagequant]]
+arch = "aarch64"
+git-tree-sha1 = "25ced17da4454a98a71271a908d0d58c48279858"
+libc = "musl"
+os = "linux"
+
+    [[libimagequant.download]]
+    sha256 = "87e5d8b90c53d5759710b3f61932a4d7456b8e124b7ef8058b0e2d4d38cae5a5"
+    url = "https://github.com/JuliaBinaryWrappers/libimagequant_jll.jl/releases/download/libimagequant-v4.4.1+0/libimagequant.v4.4.1.aarch64-linux-musl.tar.gz"
+[[libimagequant]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "b99011aac87c837c119d6aa20b39a034b85734d6"
+libc = "glibc"
+os = "linux"
+
+    [[libimagequant.download]]
+    sha256 = "6e2b9a29df7728be8b6d3faf3c9eb871e07659231575fdd9491506589aea5254"
+    url = "https://github.com/JuliaBinaryWrappers/libimagequant_jll.jl/releases/download/libimagequant-v4.4.1+0/libimagequant.v4.4.1.armv6l-linux-gnueabihf.tar.gz"
+[[libimagequant]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "b1ed3126acb5869342569013dfc066b2efaf7862"
+libc = "musl"
+os = "linux"
+
+    [[libimagequant.download]]
+    sha256 = "230673c02b45d37845b076af12f7d436a5d22418a7fc9eb159c40322c6dee84f"
+    url = "https://github.com/JuliaBinaryWrappers/libimagequant_jll.jl/releases/download/libimagequant-v4.4.1+0/libimagequant.v4.4.1.armv6l-linux-musleabihf.tar.gz"
+[[libimagequant]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "d56b97ab795fde50eb3d260ed09293f29da662b2"
+libc = "glibc"
+os = "linux"
+
+    [[libimagequant.download]]
+    sha256 = "dcbf429588976a85cf80c4f02762d2be30cd1c828f94143cd4caba22c07abca7"
+    url = "https://github.com/JuliaBinaryWrappers/libimagequant_jll.jl/releases/download/libimagequant-v4.4.1+0/libimagequant.v4.4.1.armv7l-linux-gnueabihf.tar.gz"
+[[libimagequant]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "061b2f1dbe610883ce2aad012762696c46b7a003"
+libc = "musl"
+os = "linux"
+
+    [[libimagequant.download]]
+    sha256 = "1f2f8e61307f5af2aafc4f3650502814f6f99b4b927f8d86651962f62d329ac5"
+    url = "https://github.com/JuliaBinaryWrappers/libimagequant_jll.jl/releases/download/libimagequant-v4.4.1+0/libimagequant.v4.4.1.armv7l-linux-musleabihf.tar.gz"
+[[libimagequant]]
+arch = "i686"
+git-tree-sha1 = "2c1638afd00aa25a228faa0370932b5e7d227be3"
+libc = "glibc"
+os = "linux"
+
+    [[libimagequant.download]]
+    sha256 = "703fa246d7d17b205ac8597ec6e1ab31f1dd3edc85ee4186a12ae7051670860a"
+    url = "https://github.com/JuliaBinaryWrappers/libimagequant_jll.jl/releases/download/libimagequant-v4.4.1+0/libimagequant.v4.4.1.i686-linux-gnu.tar.gz"
+[[libimagequant]]
+arch = "i686"
+git-tree-sha1 = "b7dddf80bdef14421005746e13b44d7c4a5531b9"
+libc = "musl"
+os = "linux"
+
+    [[libimagequant.download]]
+    sha256 = "d123de5c242c2d78cd7bebcb3cbea40041fc690300a9d08b1023065ad00f4b73"
+    url = "https://github.com/JuliaBinaryWrappers/libimagequant_jll.jl/releases/download/libimagequant-v4.4.1+0/libimagequant.v4.4.1.i686-linux-musl.tar.gz"
+[[libimagequant]]
+arch = "powerpc64le"
+git-tree-sha1 = "394e90c2dc2b50f5d45e110c1443087c71c039e9"
+libc = "glibc"
+os = "linux"
+
+    [[libimagequant.download]]
+    sha256 = "d89430037e89fedc8fca1ca0446ca1c67969ba264e6a2aef6bcfa9314662e408"
+    url = "https://github.com/JuliaBinaryWrappers/libimagequant_jll.jl/releases/download/libimagequant-v4.4.1+0/libimagequant.v4.4.1.powerpc64le-linux-gnu.tar.gz"
+[[libimagequant]]
+arch = "x86_64"
+git-tree-sha1 = "87637682382787b86b9289935cf2fc96a5a77537"
+os = "macos"
+
+    [[libimagequant.download]]
+    sha256 = "3f9305e19c576e3d5bc59ec15c5cdc4a912a4da1329bed08d79400c94b71923c"
+    url = "https://github.com/JuliaBinaryWrappers/libimagequant_jll.jl/releases/download/libimagequant-v4.4.1+0/libimagequant.v4.4.1.x86_64-apple-darwin.tar.gz"
+[[libimagequant]]
+arch = "x86_64"
+git-tree-sha1 = "c45abadd1ce1f564aa0f615a554c90982295eb10"
+libc = "glibc"
+os = "linux"
+
+    [[libimagequant.download]]
+    sha256 = "37ed4ab2469a26035f2af3f7d66a1d14df13c98b2b6f460af1c93e2200677273"
+    url = "https://github.com/JuliaBinaryWrappers/libimagequant_jll.jl/releases/download/libimagequant-v4.4.1+0/libimagequant.v4.4.1.x86_64-linux-gnu.tar.gz"
+[[libimagequant]]
+arch = "x86_64"
+git-tree-sha1 = "1ea8d5ca983de4779f92dd2e840cb7ab3f82710f"
+libc = "musl"
+os = "linux"
+
+    [[libimagequant.download]]
+    sha256 = "5f695ccc81445de5b04c73acc7e4494896ce35854f6e37d9c6f09923b3967061"
+    url = "https://github.com/JuliaBinaryWrappers/libimagequant_jll.jl/releases/download/libimagequant-v4.4.1+0/libimagequant.v4.4.1.x86_64-linux-musl.tar.gz"
+[[libimagequant]]
+arch = "x86_64"
+git-tree-sha1 = "59dbc6b55a7388afa63751183c12de77464075ca"
+os = "freebsd"
+
+    [[libimagequant.download]]
+    sha256 = "c3d6399a7d0eac21a47a7b5011d41c17c4785ae7d0d201b454d3a73f3f5bdcb3"
+    url = "https://github.com/JuliaBinaryWrappers/libimagequant_jll.jl/releases/download/libimagequant-v4.4.1+0/libimagequant.v4.4.1.x86_64-unknown-freebsd.tar.gz"
+[[libimagequant]]
+arch = "x86_64"
+git-tree-sha1 = "aaf8da95ebb2be223503b7e0b11ba1c697ba7a4f"
+os = "windows"
+
+    [[libimagequant.download]]
+    sha256 = "ee2c0362016c43e40c6d289b7aa7ecd224cd7455bca4a65c471304a2c18aecb7"
+    url = "https://github.com/JuliaBinaryWrappers/libimagequant_jll.jl/releases/download/libimagequant-v4.4.1+0/libimagequant.v4.4.1.x86_64-w64-mingw32.tar.gz"
